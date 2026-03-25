@@ -1,0 +1,9 @@
+streamlit>=1.54.0
+langchain>=1.2.10
+langchain-core
+langchain-groq>=1.1.2
+langchain-chroma>=1.1.0
+langchain-google-genai>=4.2.1
+langchain-classic>=1.0.1
+chromadb>=1.5.2
+groq>=0.37.1
